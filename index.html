@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="nav">
+        <div id="lag">
+            <img src="asset/71e862aaa0e69c65bac1379e591a1c12.jpg" id="logo1" alt="">
+            <p id="para">ACURATE PIONEER COLLEGE</p>
+              <input type="text" id="teacherscomment" placeholder="Teacher's Comment" oninput="updateComments()"><br><br>
+                    <input type="text" id="principalscomment" placeholder="Principal's Comment" oninput="updateComments()">
+            <form method="post" id="moveform">
+                
+    
+                <input type="text" name="name" id="name" placeholder="Enter your fullname" class="kay" required oninput="cal()">
+                <select name="class" id="class" class="kay" onchange="cal()">
+                    <option value="">--select your class---</option>
+                    <option value="SS1">JS1</option>
+                    <option value="SS1">JS2</option>
+                    <option value="SS1">JS3</option>
+                    <option value="SS1">SS1</option>
+                    <option value="SS2">SS2</option>
+                    <option value="SS3">SS3</option>
+                </select><br>
+                 
+                <table>
+                    <thead class="sub">
+
+                            <th>Subject</th>
+                            <th>Test1</th>
+                            <th>Test2</th>
+                            <th>Examination</th>
+                            <th>Total</th>
+                        
+                    </thead>
+                    <tbody id="bag">
+                        <tr>
+                            <td class="inputsub">
+                                <select name="Subject" id="subjecta" //class="inputsub" onchange="cala()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test1a" id="test1a" placeholder="Test1" required //class="inputsub" min="20" oninput="cala()">
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test2a" id="test2a" placeholder="Test2" required //class="inputsub" minlength="20" oninput="cala()">
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="exama" id="exama" placeholder="Examination" required //class="inputsub" minlength="60" oninput="cala()">
+                            </td>
+
+                            <td class="inputsub">
+                             <input type="number" name="totala" id="totala" placeholder="Total" readonly //class="inputsub" oninput="cala()">
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td class="inputsub">
+                                <select name="Subject" id="subjectb" //class="inputsub" onchange="calb()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</optionl
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test1b" id="test1b" placeholder="Test1" required //class="inputsub" oninput="calb()">
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test2b" id="test2b" placeholder="Test2" required //class="inputsub" oninput="calb()">
+                            </td>
+
+                            <td class="inputsub" >
+                                <input type="number" name="examb" id="examb" placeholder="Examination" required //class="inputsub" oninput="calb()">
+                            </td>
+
+                            <td class="inputsub">
+                             <input type="number" name="totalb" id="totalb" placeholder="Total" readonly //class="inputsub" oninput="calb()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="inputsub">
+                                <select name="Subject" id="subjectc" //class="inputsub" onchange="calc()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test1c" id="test1c" placeholder="Test1" required //class="inputsub" oninput="calc()">
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="test2c" id="test2c" placeholder="Test2" required //class="inputsub" oninput="calc()">
+                            </td>
+
+                            <td class="inputsub">
+                                <input type="number" name="examc" id="examc" placeholder="Examination" required //class="inputsub" oninput="calc()">
+                            </td>
+
+                            <td class="inputsub">
+                             <input type="number" name="totalc" id="totalc" placeholder="Total" readonly //class="inputsub" oninput="calc()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="inputsub">
+                                <select name="Subject" id="subjectd" //class="inputsub" onchange="cald()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1d" id="test1d" placeholder="Test1" required class="inputsub" oninput="cald()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2d" id="test2d" placeholder="Test2" required class="inputsub" oninput="cald()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="examd" id="examd" placeholder="Examination" required class="inputsub" oninput="cald()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totald" id="totald" placeholder="Total" readonly class="inputsub" oninput="cald()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <select name="Subject" id="subjecte" class="inputsub" onchange="cale()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1e" id="test1e" placeholder="Test1" required class="inputsub" oninput="cale()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2e" id="test2e" placeholder="Test2" required class="inputsub" oninput="cale()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="exame" id="exame" placeholder="Examination" required class="inputsub" oninput="cale()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totale" id="totale" placeholder="Total" readonly class="inputsub" oninput="cale()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <select name="Subject" id="subjectf" class="inputsub" onchange="calf()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1f" id="test1f" placeholder="Test1" required class="inputsub" oninput="calf()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2f" id="test2f" placeholder="Test2" required class="inputsub" oninput="calf()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="examf" id="examf" placeholder="Examination" required class="inputsub" oninput="calf()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totalf" id="totalf" placeholder="Total" readonly class="inputsub" oninput="calf()">
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>
+                                <select name="Subject" id="subject" class="inputsub" onchange="calg()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1g" id="test1g" placeholder="Test1" required class="inputsub" oninput="calg()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2g" id="test2g" placeholder="Test2" required class="inputsub" oninput="calg()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="examg" id="examg" placeholder="Examination" required class="inputsub" oninput="calg()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totalg" id="totalg" placeholder="Total" readonly class="inputsub" oninput="calg()">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <select name="Subject" id="subject" class="inputsub" onchange="calh()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1h" id="test1h" placeholder="Test1" required class="inputsub" oninput="calh()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2h" id="test2h" placeholder="Test2" required class="inputsub"  oninput="calh()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="examh" id="examh" placeholder="Examination" required class="inputsub"  oninput="calh()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totalh" id="totalh" placeholder="Total" readonly class="inputsub"  oninput="calh()">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <select name="Subject" id="subject" class="inputsub" onchange="cali()">
+                                    <option value="">--select your subject--</option>
+                                    <option value="mathematics">mathematics</option>
+                                    <option value="english">english</option>
+                                    <option value="civic education">civic education</option>
+                                    <option value="biology">biology</option>
+                                    <option value="physics">physics</option>
+                                    <option value="chemistry">chemistry</option>
+                                    <option value="agric">agric</option>
+                                    <option value="CCP">CCP</option>
+                                    <option value="geography">geography</option>
+                                </select>
+                            </td>
+
+                            <td>
+                                <input type="number" name="test1i" id="test1i" placeholder="Test1" required class="inputsub" oninput="cali()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="test2i" id="test2i" placeholder="Test2" required class="inputsub" oninput="cali()">
+                            </td>
+
+                            <td>
+                                <input type="number" name="exami" id="exami" placeholder="Examination" required class="inputsub" oninput="cali()">
+                            </td>
+
+                            <td>
+                             <input type="number" name="totali" id="totali" placeholder="Total" readonly class="inputsub" oninput="cali()">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </form>
+
+            <script type="text/javascript">
+                 function cal() {
+                    let name = document.getElementById("name").value;
+                    document.getElementById("rname").innerHTML = name;
+
+                    let classs = document.getElementById("class").value;
+                    document.getElementById("rclass").innerHTML = classs;
+                    
+                 }
+
+                  function updateComments() {
+            document.getElementById("tComment").innerText =
+                document.getElementById("teacherscomment").value;
+            document.getElementById("pComment").innerText =
+                document.getElementById("principalscomment").value;
+        }
+
+                 function cala() {
+                    let subject = document.getElementById("subjecta").value;
+                    document.getElementById("rsuba").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1a").value;
+                    let test2 = document.getElementById("test2a").value;
+                    let exam = document.getElementById("exama").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totala").value = total;
+                    document.getElementById("rtotala").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradea").innerHTML = "A";
+                        document.getElementById("rremarka").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradea").innerHTML = "B";
+                        document.getElementById("rremarka").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradea").innerHTML = "C";
+                        document.getElementById("rremarka").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradea").innerHTML = "D";
+                        document.getElementById("rremarka").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradea").innerHTML = "F";
+                        document.getElementById("rremarka").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calb() {
+                    let subject = document.getElementById("subjectb").value;
+                    document.getElementById("rsubb").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1b").value;
+                    let test2 = document.getElementById("test2b").value;
+                    let exam = document.getElementById("examb").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalb").value = total;
+                    document.getElementById("rtotalb").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradeb").innerHTML = "A";
+                        document.getElementById("rremarkb").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradeb").innerHTML = "B";
+                        document.getElementById("rremarkb").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradeb").innerHTML = "C";
+                        document.getElementById("rremarkb").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradeb").innerHTML = "D";
+                        document.getElementById("rremarkb").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradeb").innerHTML = "F";
+                        document.getElementById("rremarkb").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calc() {
+                    let subject = document.getElementById("subjectc").value;
+                    document.getElementById("rsubc").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1c").value;
+                    let test2 = document.getElementById("test2c").value;
+                    let exam = document.getElementById("examc").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalc").value = total;
+                    document.getElementById("rtotalc").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradec").innerHTML = "A";
+                        document.getElementById("rremarkc").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradec").innerHTML = "B";
+                        document.getElementById("rremarka").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradec").innerHTML = "C";
+                        document.getElementById("rremarkc").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradec").innerHTML = "D";
+                        document.getElementById("rremarkc").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradec").innerHTML = "F";
+                        document.getElementById("rremarkc").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function cald() {
+                    let subject = document.getElementById("subjectd").value;
+                    document.getElementById("rsubd").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1d").value;
+                    let test2 = document.getElementById("test2d").value;
+                    let exam = document.getElementById("examd").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totald").value = total;
+                    document.getElementById("rtotald").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgraded").innerHTML = "A";
+                        document.getElementById("rremarkd").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgraded").innerHTML = "B";
+                        document.getElementById("rremarkd").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgraded").innerHTML = "C";
+                        document.getElementById("rremarkd").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgraded").innerHTML = "D";
+                        document.getElementById("rremarkd").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgraded").innerHTML = "F";
+                        document.getElementById("rremarkd").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function cale() {
+                    let subject = document.getElementById("subjecte").value;
+                    document.getElementById("rsube").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1e").value;
+                    let test2 = document.getElementById("test2e").value;
+                    let exam = document.getElementById("exame").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totale").value = total;
+                    document.getElementById("rtotale").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradee").innerHTML = "A";
+                        document.getElementById("rremarke").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradee").innerHTML = "B";
+                        document.getElementById("rremarke").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradee").innerHTML = "C";
+                        document.getElementById("rremarke").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradee").innerHTML = "D";
+                        document.getElementById("rremarke").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradee").innerHTML = "F";
+                        document.getElementById("rremarke").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calf() {
+                    let subject = document.getElementById("subjectf").value;
+                    document.getElementById("rsubf").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1f").value;
+                    let test2 = document.getElementById("test2f").value;
+                    let exam = document.getElementById("examf").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalf").value = total;
+                    document.getElementById("rtotalf").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradef").innerHTML = "A";
+                        document.getElementById("rremarkf").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradef").innerHTML = "B";
+                        document.getElementById("rremarkf").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradef").innerHTML = "C";
+                        document.getElementById("rremarkf").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradef").innerHTML = "D";
+                        document.getElementById("rremarkf").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradef").innerHTML = "F";
+                        document.getElementById("rremarkf").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calg() {
+                    let subject = document.getElementById("subjectg").value;
+                    document.getElementById("rsubg").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1g").value;
+                    let test2 = document.getElementById("test2g").value;
+                    let exam = document.getElementById("examg").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalg").value = total;
+                    document.getElementById("rtotalg").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradeg").innerHTML = "A";
+                        document.getElementById("rremarkg").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradeg").innerHTML = "B";
+                        document.getElementById("rremarkg").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradeg").innerHTML = "C";
+                        document.getElementById("rremarkg").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradeg").innerHTML = "D";
+                        document.getElementById("rremarkg").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradeg").innerHTML = "F";
+                        document.getElementById("rremarkg").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calf() {
+                    let subject = document.getElementById("subjectf").value;
+                    document.getElementById("rsubf").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1f").value;
+                    let test2 = document.getElementById("test2f").value;
+                    let exam = document.getElementById("examf").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalf").value = total;
+                    document.getElementById("rtotalf").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradef").innerHTML = "A";
+                        document.getElementById("rremarkf").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradef").innerHTML = "B";
+                        document.getElementById("rremarkf").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradef").innerHTML = "C";
+                        document.getElementById("rremarkf").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradef").innerHTML = "D";
+                        document.getElementById("rremarkf").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradef").innerHTML = "F";
+                        document.getElementById("rremarkf").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+                 function calf() {
+                    let subject = document.getElementById("subjectf").value;
+                    document.getElementById("rsubf").innerHTML = subject;
+
+                    let test1 = document.getElementById("test1f").value;
+                    let test2 = document.getElementById("test2f").value;
+                    let exam = document.getElementById("examf").value;
+                    
+                    let total = Number(test1)+Number(test2)+Number(exam);
+                    document.getElementById("totalf").value = total;
+                    document.getElementById("rtotalf").innerHTML = total;
+
+                    if(total >= 70 && total <= 100) {
+                        document.getElementById("rgradef").innerHTML = "A";
+                        document.getElementById("rremarkf").innerHTML = "Excellent";
+                    }
+                    else if(total >= 60) {
+                        document.getElementById("rgradef").innerHTML = "B";
+                        document.getElementById("rremarkf").innerHTML = "Good";
+                    }
+                    else if(total >= 50) {
+                        document.getElementById("rgradef").innerHTML = "C";
+                        document.getElementById("rremarkf").innerHTML = "Credit";
+                    }
+                    else if(total >= 45) {
+                        document.getElementById("rgradef").innerHTML = "D";
+                        document.getElementById("rremarkf").innerHTML = "Average";
+                    }
+                    
+                    else if(total >= 0) {
+                        document.getElementById("rgradef").innerHTML = "F";
+                        document.getElementById("rremarkf").innerHTML = "Fail";
+                    }
+                    else{
+                         "Invalid";
+                    }
+                    
+                    
+                 }
+               
+                
+            </script>
+
+        </div>
+
+        <div id="sec">
+            <div id="rname">NAME:</div>
+            <div id="rclass">CLASS:</div>
+            <table class="tail">
+                <thead>
+                    <th>S/N</th>
+                    <th>SUBJECT</th>
+                    <th>TOTAL</th>
+                    <th>GRADE</th>
+                    <th>REMARK</th>
+                </thead>
+                <tbody>
+                   <tr>
+                    <td class="lag">1</td>
+                    <td id="rsuba" class="lag"></td>
+                    <td id="rtotala" class="lag"></td>
+                    <td id="rgradea" class="lag"></td>
+                    <td id="rremarka" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">2</td>
+                    <td id="rsubb" class="lag"></td>
+                    <td id="rtotalb" class="lag"></td>
+                    <td id="rgradeb" class="lag"></td>
+                    <td id="rremarkb" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">3</td>
+                    <td id="rsubc" class="lag"></td>
+                    <td id="rtotalc" class="lag"></td>
+                    <td id="rgradec" class="lag"></td>
+                    <td id="rremarkc" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">4</td>
+                    <td id="rsubd" class="lag"></td>
+                    <td id="rtotald" class="lag"></td>
+                    <td id="rgraded" class="lag"></td>
+                    <td id="rremarkd" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">5</td>
+                    <td id="rsube" class="lag"></td>
+                    <td id="rtotale" class="lag"></td>
+                    <td id="rgradee" class="lag"></td>
+                    <td id="rremarke" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">6</td>
+                    <td id="rsubf" class="lag"></td>
+                    <td id="rtotalf" class="lag"></td>
+                    <td id="rgradef" class="lag"></td>
+                    <td id="rremarkf" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">7</td>
+                    <td id="rsubg" class="lag"></td>
+                    <td id="rtotalg" class="lag"></td>
+                    <td id="rgradeg" class="lag"></td>
+                    <td id="rremarkg" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">8</td>
+                    <td id="rsubh" class="lag"></td>
+                    <td id="rtotalh" class="lag"></td>
+                    <td id="rgradeh" class="lag"></td>
+                    <td id="rremarkh" class="lag"></td>
+                   </tr>
+                   <tr>
+                    <td class="lag">9</td>
+                    <td id="rsubi" class="lag"></td>
+                    <td id="rtotali" class="lag"></td>
+                    <td id="rgradei" class="lag" ></td>
+                    <td id="rremarki" class="lag"></td>
+                   </tr>
+                </tbody>
+            </table>
+
+              <p id="tComment"><strong>Teacher's Comment:</strong> <span></span></p>
+            <p id="pComment"><strong>Principal's Comment:</strong> <span></span></p>
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
